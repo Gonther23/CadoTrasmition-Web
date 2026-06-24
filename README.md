@@ -2,6 +2,8 @@
 
 Landing page profesional para **Cado Transmitimos**, centro de servicio autorizado por Allison Transmission. Diagnóstico computarizado con Allison DOC®, reparación especializada y mantenimiento preventivo para transmisiones automáticas.
 
+🌐 **Producción:** [cado-trasmition-web.vercel.app](https://cado-trasmition-web.vercel.app/)
+
 ---
 
 ## Stack tecnológico
@@ -118,8 +120,8 @@ npm run preview
 - [ ] Conectar formulario de contacto (EmailJS, Formspree o API propia)
 - [ ] Reemplazar placeholder de Google Analytics (`G-XXXXXXXXXX`)
 - [ ] Agregar imágenes reales (logo, taller, equipo)
+- [x] Desplegar en Vercel → [cado-trasmition-web.vercel.app](https://cado-trasmition-web.vercel.app/)
 - [ ] Configurar dominio personalizado
-- [ ] Desplegar (Vercel, Netlify, GitHub Pages)
 
 ---
 
