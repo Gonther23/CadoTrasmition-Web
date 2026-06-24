@@ -1,0 +1,17 @@
+{
+  "name": "Cado Transmitimos — Centro Autorizado Allison Transmission",
+  "short_name": "Cado Transmitimos",
+  "description": "Centro de servicio autorizado Allison Transmission. Diagnóstico, mantenimiento, overhaul y venta de componentes originales.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f8f9fc",
+  "theme_color": "#1a1f36",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
